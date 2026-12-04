@@ -1,0 +1,1220 @@
+{
+  "tool": "cmis_analyzer",
+  "version": "0.1.0",
+  "spec_basis": "OIF-CMIS-05.3, SFF-8024 Rev 4.13",
+  "file": {
+    "path": "bin/30808000001.bin",
+    "size": 256,
+    "format": "Lower Memory + Page 00h (256-byte flat image)"
+  },
+  "module": {
+    "identifier": "QSFP+ or later with Common Management Interface Specification (CMIS)",
+    "identifier_code": 30,
+    "cmis_revision": "5.2",
+    "memory_model": "paged",
+    "vendor": {
+      "name": "JTPTICS",
+      "oui": "00-00-00",
+      "part_number": "JTQ112-400GAOC5",
+      "revision": "01",
+      "serial_number": "JTA202510004",
+      "date_code": "251020",
+      "clei": ""
+    }
+  },
+  "pages": [
+    {
+      "page": null,
+      "bank": null,
+      "name": "lower_memory",
+      "desc": "CMIS 5.3 8.2 Lower Memory (bytes 0-127)",
+      "size": 128,
+      "checksums": [],
+      "fields": [
+        {
+          "name": "Identifier",
+          "address": 0,
+          "size": 1,
+          "raw": "1E",
+          "decoded": 30,
+          "display": "QSFP+ or later with Common Management Interface Specification (CMIS)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-5 / SFF-8024 Table 4-1",
+          "issues": []
+        },
+        {
+          "name": "CmisRevision",
+          "address": 1,
+          "size": 1,
+          "raw": "52",
+          "decoded": "5.2",
+          "display": "CMIS 5.2",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-5",
+          "issues": []
+        },
+        {
+          "name": "ManagementCharacteristics",
+          "address": 2,
+          "size": 1,
+          "raw": "04",
+          "decoded": {
+            "memory_model": "paged",
+            "stepped_config_only": false,
+            "mci_max_speed": 1,
+            "auto_commissioning": 0
+          },
+          "display": "memory=paged, steppedConfigOnly=0, mciMaxSpeed=up to 1 MHz, autoCommissioning=00b",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-5",
+          "issues": []
+        },
+        {
+          "name": "GlobalStatus",
+          "address": 3,
+          "size": 1,
+          "raw": "06",
+          "decoded": {
+            "module_state": "ModuleReady",
+            "interrupt_deasserted": false
+          },
+          "display": "ModuleReady; interrupt ASSERTED",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-6/8-7",
+          "issues": []
+        },
+        {
+          "name": "FlagsSummaryBank0",
+          "address": 4,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.3",
+          "issues": []
+        },
+        {
+          "name": "FlagsSummaryBank1",
+          "address": 5,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.3",
+          "issues": []
+        },
+        {
+          "name": "FlagsSummaryBank2",
+          "address": 6,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.3",
+          "issues": []
+        },
+        {
+          "name": "FlagsSummaryBank3",
+          "address": 7,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.3",
+          "issues": []
+        },
+        {
+          "name": "ModuleFlags1",
+          "address": 8,
+          "size": 1,
+          "raw": "01",
+          "decoded": {
+            "bit0": true,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "01 (bits 0)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-9",
+          "issues": []
+        },
+        {
+          "name": "ModuleFlagsTempVcc",
+          "address": 9,
+          "size": 1,
+          "raw": "80",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": true
+          },
+          "display": "80 (bits 7)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-9",
+          "issues": []
+        },
+        {
+          "name": "ModuleFlagsAux12",
+          "address": 10,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-9",
+          "issues": []
+        },
+        {
+          "name": "ModuleFlagsAux3Custom",
+          "address": 11,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-9",
+          "issues": []
+        },
+        {
+          "name": "ModuleFlagsReserved",
+          "address": 12,
+          "size": 1,
+          "raw": "00",
+          "decoded": "00",
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-9",
+          "issues": []
+        },
+        {
+          "name": "CustomModuleFlags",
+          "address": 13,
+          "size": 1,
+          "raw": "00",
+          "decoded": "00",
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-9",
+          "issues": []
+        },
+        {
+          "name": "Temperature",
+          "address": 14,
+          "size": 2,
+          "raw": "1592",
+          "decoded": 21.5703125,
+          "display": "21.57 degC",
+          "unit": "degC",
+          "spec": "CMIS 5.3 Table 8-10",
+          "issues": []
+        },
+        {
+          "name": "Vcc",
+          "address": 16,
+          "size": 2,
+          "raw": "795F",
+          "decoded": 3.1071,
+          "display": "3.107 V",
+          "unit": "V",
+          "spec": "CMIS 5.3 Table 8-10",
+          "issues": []
+        },
+        {
+          "name": "Aux1MonValue",
+          "address": 18,
+          "size": 2,
+          "raw": "0000",
+          "decoded": 0,
+          "display": "0",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-10",
+          "issues": []
+        },
+        {
+          "name": "Aux2MonValue",
+          "address": 20,
+          "size": 2,
+          "raw": "0000",
+          "decoded": 0,
+          "display": "0",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-10",
+          "issues": []
+        },
+        {
+          "name": "Aux3MonValue",
+          "address": 22,
+          "size": 2,
+          "raw": "0000",
+          "decoded": 0,
+          "display": "0",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-10",
+          "issues": []
+        },
+        {
+          "name": "CustomMonValue",
+          "address": 24,
+          "size": 2,
+          "raw": "0000",
+          "decoded": "0000",
+          "display": "0000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-10",
+          "issues": []
+        },
+        {
+          "name": "ModuleControls1",
+          "address": 26,
+          "size": 1,
+          "raw": "40",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": true,
+            "bit7": false
+          },
+          "display": "40 (bits 6)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.6",
+          "issues": []
+        },
+        {
+          "name": "ModuleControls2",
+          "address": 27,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.6",
+          "issues": []
+        },
+        {
+          "name": "ModuleControls3",
+          "address": 28,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.6",
+          "issues": []
+        },
+        {
+          "name": "ModuleControls4",
+          "address": 29,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.6",
+          "issues": []
+        },
+        {
+          "name": "ModuleControls5",
+          "address": 30,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.6",
+          "issues": []
+        },
+        {
+          "name": "ModuleMasks1",
+          "address": 31,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.7",
+          "issues": []
+        },
+        {
+          "name": "ModuleMasks2",
+          "address": 32,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.7",
+          "issues": []
+        },
+        {
+          "name": "ModuleMasks3",
+          "address": 33,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.7",
+          "issues": []
+        },
+        {
+          "name": "ModuleMasks4",
+          "address": 34,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.7",
+          "issues": []
+        },
+        {
+          "name": "ModuleMasks5",
+          "address": 35,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.7",
+          "issues": []
+        },
+        {
+          "name": "ModuleMasks6",
+          "address": 36,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.7",
+          "issues": []
+        },
+        {
+          "name": "CdbCommandStatus",
+          "address": 37,
+          "size": 2,
+          "raw": "0000",
+          "decoded": "0000",
+          "display": "0000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 8.2.8",
+          "issues": []
+        },
+        {
+          "name": "FirmwareRevActive",
+          "address": 39,
+          "size": 2,
+          "raw": "0485",
+          "decoded": {
+            "major": 4,
+            "minor": 133
+          },
+          "display": "V4.85",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-15",
+          "issues": []
+        },
+        {
+          "name": "ModuleFaultCause",
+          "address": 41,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "No Fault detected (or field not supported)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-16",
+          "issues": []
+        },
+        {
+          "name": "MiscStatusPassword",
+          "address": 42,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "not supported (legacy before CMIS 5.3)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-17",
+          "issues": []
+        },
+        {
+          "name": "MiscStatusReserved",
+          "address": 43,
+          "size": 3,
+          "raw": "000000",
+          "decoded": "000000",
+          "display": "000000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-17",
+          "issues": []
+        },
+        {
+          "name": "Reserved46_55",
+          "address": 46,
+          "size": 10,
+          "raw": "00000000000000000000",
+          "decoded": "00000000000000000000",
+          "display": "00000000000000000000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4",
+          "issues": []
+        },
+        {
+          "name": "CmisSmSupport",
+          "address": 56,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "undefined (legacy, before CMIS 5.3)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-18",
+          "issues": []
+        },
+        {
+          "name": "ModuleFunctionType",
+          "address": 57,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "Transmission Module",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-18",
+          "issues": []
+        },
+        {
+          "name": "Reserved58_59",
+          "address": 58,
+          "size": 2,
+          "raw": "0000",
+          "decoded": "0000",
+          "display": "0000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-18",
+          "issues": []
+        },
+        {
+          "name": "SFF8024ModuleSubtype",
+          "address": 60,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "Unknown or Unspecified",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-18 / SFF-8024 Table 4-11",
+          "issues": []
+        },
+        {
+          "name": "SFF8024FiberFaceType",
+          "address": 61,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "Unknown or unspecified",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-18 / SFF-8024 Table 4-12",
+          "issues": []
+        },
+        {
+          "name": "LowPowerRestrictions",
+          "address": 62,
+          "size": 1,
+          "raw": "00",
+          "decoded": {
+            "bit0": false,
+            "bit1": false,
+            "bit2": false,
+            "bit3": false,
+            "bit4": false,
+            "bit5": false,
+            "bit6": false,
+            "bit7": false
+          },
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-19",
+          "issues": []
+        },
+        {
+          "name": "Reserved63",
+          "address": 63,
+          "size": 1,
+          "raw": "00",
+          "decoded": "00",
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-18",
+          "issues": []
+        },
+        {
+          "name": "CustomPciArea",
+          "address": 64,
+          "size": 21,
+          "raw": "000000000000000000000000000000000000000000",
+          "decoded": "000000000000000000000000000000000000000000",
+          "display": "000000000000000000000000000000000000000000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-4 (PCI-SIG coordinated)",
+          "issues": []
+        },
+        {
+          "name": "MediaType",
+          "address": 85,
+          "size": 1,
+          "raw": "04",
+          "decoded": 4,
+          "display": "Active Cables",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-20/8-21",
+          "issues": []
+        },
+        {
+          "name": "AppDescriptors",
+          "address": 86,
+          "size": 32,
+          "raw": "3203440132032205500344014F0344014E0322054D032205310344010F034401",
+          "decoded": [
+            {
+              "app_sel": 1,
+              "host_electrical_id": 50,
+              "host_id_name": "IB NDR (Arch. Spec. Vol.2)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 4,
+              "media_lane_count": 4,
+              "host_lane_assignment_options": 1
+            },
+            {
+              "app_sel": 2,
+              "host_electrical_id": 50,
+              "host_id_name": "IB NDR (Arch. Spec. Vol.2)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 2,
+              "media_lane_count": 2,
+              "host_lane_assignment_options": 5
+            },
+            {
+              "app_sel": 3,
+              "host_electrical_id": 80,
+              "host_id_name": "400GAUI-4-L C2M (Annex 120G)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 4,
+              "media_lane_count": 4,
+              "host_lane_assignment_options": 1
+            },
+            {
+              "app_sel": 4,
+              "host_electrical_id": 79,
+              "host_id_name": "400GAUI-4-S C2M (Annex 120G)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 4,
+              "media_lane_count": 4,
+              "host_lane_assignment_options": 1
+            },
+            {
+              "app_sel": 5,
+              "host_electrical_id": 78,
+              "host_id_name": "200GAUI-2-L C2M (Annex 120G)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 2,
+              "media_lane_count": 2,
+              "host_lane_assignment_options": 5
+            },
+            {
+              "app_sel": 6,
+              "host_electrical_id": 77,
+              "host_id_name": "200GAUI-2-S C2M (Annex 120G)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 2,
+              "media_lane_count": 2,
+              "host_lane_assignment_options": 5
+            },
+            {
+              "app_sel": 7,
+              "host_electrical_id": 49,
+              "host_id_name": "IB HDR (Arch. Spec. Vol.2)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 4,
+              "media_lane_count": 4,
+              "host_lane_assignment_options": 1
+            },
+            {
+              "app_sel": 8,
+              "host_electrical_id": 15,
+              "host_id_name": "200GAUI-4 C2M (Annex 120E)",
+              "media_interface_id": 3,
+              "media_id_name": "Active Cable assembly with BER < 2.6e-4",
+              "host_lane_count": 4,
+              "media_lane_count": 4,
+              "host_lane_assignment_options": 1
+            }
+          ],
+          "display": "8 app(s): IB NDR; IB NDR; 400GAUI-4-L C2M; 400GAUI-4-S C2M; +4 more",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-22/8-23",
+          "issues": []
+        },
+        {
+          "name": "PasswordChangeEntry",
+          "address": 118,
+          "size": 4,
+          "raw": "00000000",
+          "decoded": "00000000",
+          "display": "00000000",
+          "unit": null,
+          "spec": "CMIS 5.3 8.2.14",
+          "issues": []
+        },
+        {
+          "name": "PasswordEntry",
+          "address": 122,
+          "size": 4,
+          "raw": "00000000",
+          "decoded": "00000000",
+          "display": "00000000",
+          "unit": null,
+          "spec": "CMIS 5.3 8.2.14",
+          "issues": []
+        },
+        {
+          "name": "BankSelect",
+          "address": 126,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": null,
+          "spec": "CMIS 5.3 8.2.15",
+          "issues": []
+        },
+        {
+          "name": "PageSelect",
+          "address": 127,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": null,
+          "spec": "CMIS 5.3 8.2.15",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "page": 0,
+      "bank": null,
+      "name": "page_00h",
+      "desc": "CMIS 5.3 8.3 Page 00h (Administrative Information)",
+      "size": 128,
+      "checksums": [
+        {
+          "address": 222,
+          "raw": "92",
+          "computed": "92",
+          "covered": [
+            128,
+            221
+          ],
+          "valid": true,
+          "spec": "CMIS 5.3 8.3.11"
+        }
+      ],
+      "fields": [
+        {
+          "name": "IdentifierCopy",
+          "address": 128,
+          "size": 1,
+          "raw": "1E",
+          "decoded": 30,
+          "display": "QSFP+ or later with Common Management Interface Specification (CMIS)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-27 (must equal byte 0)",
+          "issues": []
+        },
+        {
+          "name": "VendorName",
+          "address": 129,
+          "size": 16,
+          "raw": "4A545054494353202020202020202020",
+          "decoded": "JTPTICS",
+          "display": "JTPTICS",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-28",
+          "issues": []
+        },
+        {
+          "name": "VendorOUI",
+          "address": 145,
+          "size": 3,
+          "raw": "000000",
+          "decoded": "00-00-00",
+          "display": "00-00-00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-28",
+          "issues": [
+            "OUI is all zero (unspecified per CMIS 8.3.2.2)"
+          ]
+        },
+        {
+          "name": "VendorPN",
+          "address": 148,
+          "size": 16,
+          "raw": "4A54513131322D34303047414F433520",
+          "decoded": "JTQ112-400GAOC5",
+          "display": "JTQ112-400GAOC5",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-28",
+          "issues": []
+        },
+        {
+          "name": "VendorRev",
+          "address": 164,
+          "size": 2,
+          "raw": "3031",
+          "decoded": "01",
+          "display": "01",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-28",
+          "issues": []
+        },
+        {
+          "name": "VendorSN",
+          "address": 166,
+          "size": 16,
+          "raw": "4A544132303235313030303420202020",
+          "decoded": "JTA202510004",
+          "display": "JTA202510004",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-28",
+          "issues": []
+        },
+        {
+          "name": "DateCode",
+          "address": 182,
+          "size": 8,
+          "raw": "3235313032302020",
+          "decoded": {
+            "year": 2025,
+            "month": 10,
+            "day": 20,
+            "lot": ""
+          },
+          "display": "251020",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-29",
+          "issues": [],
+          "note": "YYMMDD + 2-char lot code"
+        },
+        {
+          "name": "CLEICode",
+          "address": 190,
+          "size": 10,
+          "raw": "20202020202020202020",
+          "decoded": "",
+          "display": "",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-30",
+          "issues": []
+        },
+        {
+          "name": "ModulePowerClass",
+          "address": 200,
+          "size": 1,
+          "raw": "E0",
+          "decoded": 8,
+          "display": "Power class 8",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-31",
+          "issues": []
+        },
+        {
+          "name": "MaxPower",
+          "address": 201,
+          "size": 1,
+          "raw": "20",
+          "decoded": 8.0,
+          "display": "8 W",
+          "unit": "W",
+          "spec": "CMIS 5.3 Table 8-31",
+          "issues": []
+        },
+        {
+          "name": "CableAssemblyLinkLength",
+          "address": 202,
+          "size": 1,
+          "raw": "45",
+          "decoded": 5.0,
+          "display": "5 m",
+          "unit": "m",
+          "spec": "CMIS 5.3 Table 8-32",
+          "issues": []
+        },
+        {
+          "name": "ConnectorType",
+          "address": 203,
+          "size": 1,
+          "raw": "23",
+          "decoded": 35,
+          "display": "No separable connector",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-33 / SFF-8024 Table 4-3",
+          "issues": []
+        },
+        {
+          "name": "Attenuation5GHz",
+          "address": 204,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": "dB",
+          "spec": "CMIS 5.3 Table 8-34",
+          "issues": []
+        },
+        {
+          "name": "Attenuation7GHz",
+          "address": 205,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": "dB",
+          "spec": "CMIS 5.3 Table 8-34",
+          "issues": []
+        },
+        {
+          "name": "Attenuation12p9GHz",
+          "address": 206,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": "dB",
+          "spec": "CMIS 5.3 Table 8-34",
+          "issues": []
+        },
+        {
+          "name": "Attenuation25p8GHz",
+          "address": 207,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": "dB",
+          "spec": "CMIS 5.3 Table 8-34",
+          "issues": []
+        },
+        {
+          "name": "Attenuation53p1GHz",
+          "address": 208,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "0",
+          "unit": "dB",
+          "spec": "CMIS 5.3 Table 8-34",
+          "issues": []
+        },
+        {
+          "name": "Reserved209",
+          "address": 209,
+          "size": 1,
+          "raw": "00",
+          "decoded": "00",
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-34",
+          "issues": []
+        },
+        {
+          "name": "MediaLaneInformation",
+          "address": 210,
+          "size": 1,
+          "raw": "F0",
+          "decoded": {
+            "media_lane_1_unsupported": false,
+            "media_lane_2_unsupported": false,
+            "media_lane_3_unsupported": false,
+            "media_lane_4_unsupported": false,
+            "media_lane_5_unsupported": true,
+            "media_lane_6_unsupported": true,
+            "media_lane_7_unsupported": true,
+            "media_lane_8_unsupported": true
+          },
+          "display": "F0 (lanes 5,6,7,8 unsupported)",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-35",
+          "issues": []
+        },
+        {
+          "name": "FarEndConfiguration",
+          "address": 211,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "00 - Undefined. Module with detachable media",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-36..8-38",
+          "issues": []
+        },
+        {
+          "name": "MediaInterfaceTechnology",
+          "address": 212,
+          "size": 1,
+          "raw": "00",
+          "decoded": 0,
+          "display": "850 nm VCSEL",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-39/8-40",
+          "issues": []
+        },
+        {
+          "name": "MCIAdvertisement",
+          "address": 213,
+          "size": 2,
+          "raw": "0000",
+          "decoded": "0000",
+          "display": "0000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-41 (SPIMCI only)",
+          "issues": []
+        },
+        {
+          "name": "Reserved215_220",
+          "address": 215,
+          "size": 6,
+          "raw": "000000000000",
+          "decoded": "000000000000",
+          "display": "000000000000",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-26",
+          "issues": []
+        },
+        {
+          "name": "CustomByte221",
+          "address": 221,
+          "size": 1,
+          "raw": "00",
+          "decoded": "00",
+          "display": "00",
+          "unit": null,
+          "spec": "CMIS 5.3 Table 8-26",
+          "issues": []
+        },
+        {
+          "name": "PageChecksum",
+          "address": 222,
+          "size": 1,
+          "raw": "92",
+          "decoded": 146,
+          "display": "146",
+          "unit": null,
+          "spec": "CMIS 5.3 8.3.11 (sum of bytes 128-221)",
+          "issues": []
+        },
+        {
+          "name": "CustomInfoArea",
+          "address": 223,
+          "size": 33,
+          "raw": "000000000000000000000000000000000000000000000000000000000000000000",
+          "decoded": "000000000000000000000000000000000000000000000000000000000000000000",
+          "display": "000000000000000000000000000000000000000000000000000000000000000000",
+          "unit": null,
+          "spec": "CMIS 5.3 8.3.12 (vendor non-volatile)",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "errors": 0,
+    "warnings": 1,
+    "findings": [
+      {
+        "severity": "warning",
+        "check": "oui_nonzero",
+        "message": "VendorOUI: OUI is all zero (unspecified per CMIS 8.3.2.2)",
+        "where": "page_00h:VendorOUI@145"
+      },
+      {
+        "severity": "info",
+        "check": "checksum",
+        "message": "Lower Memory (bytes 0-127) has no checksum in CMIS; any byte there may look like one by coincidence (e.g. a temperature byte)",
+        "where": null
+      },
+      {
+        "severity": "info",
+        "check": "checksum",
+        "message": "page_00h checksum OK: byte 222 = 92h covers bytes 128-221 (CMIS 5.3 8.3.11)",
+        "where": "page_00h:checksum@222"
+      }
+    ]
+  }
+}

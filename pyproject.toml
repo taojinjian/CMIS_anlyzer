@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmis-analyzer"
+version = "0.1.0"
+description = "CMIS write-code file parser / validator / editor for optical transceiver modules (OIF-CMIS-05.3, SFF-8024)"
+requires-python = ">=3.9"
+license = { text = "Proprietary" }
+
+[project.scripts]
+cmis-analyzer = "cmis_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cmis_analyzer*"]
